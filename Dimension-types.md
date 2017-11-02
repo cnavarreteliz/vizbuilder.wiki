@@ -19,10 +19,13 @@ Define the chart that you want for this dimension. By default, VizBuilder try to
 | TYPE | Description | Default Chart |
 | --- | --- | --- |
 | AGE | | BarChart |
+| GENDER | | BarChart |
 | FLOW:FROM | | Treemap |
 | FLOW:TO | | Treemap |
 | NETWORK | | NetworkChart |
 | LOCATION | | Geomap |
+| OCCUPATION | | Geomap |
+| EDUCATION | | Geomap |
 
 ### level {number}
 This method allows you to switch between the levels in your dimension. (Default is 1)
