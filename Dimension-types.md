@@ -14,7 +14,7 @@ A simple VizBuilder config can be generated with the following code:
 Define the dimension type. (Required)
 
 ### chart {string}
-Define recommended chart for this dimension. Above you can see custom chart type.
+Define the chart that you want for this dimension. By default, VizBuilder try to recognize good options for your data, and below you can see chart by default for type. If "type" is not defined, chart by default is Treemap.
 
 | TYPE | Description | Default Chart |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ Define recommended chart for this dimension. Above you can see custom chart type
 | EDUCATION | Treemap | Treemap |
 
 ### level {number}
-Set depth in chart for this dimension (Default is 1)
+This method allows you to switch between the levels in your dimension. (Default is 1)
 
 
 
