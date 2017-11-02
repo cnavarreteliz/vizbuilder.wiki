@@ -18,18 +18,20 @@ Define the chart that you want for this dimension. By default, VizBuilder try to
 
 | TYPE | Description | Default Chart |
 | --- | --- | --- |
-| AGE | BarChart | BarChart |
-| FLOW | | Treemap |
+| AGE | | BarChart |
+| FLOW:FROM | | Treemap |
+| FLOW:TO | | Treemap |
 | NETWORK | | NetworkChart |
-| LOCATION | Geomap | Geomap |
-| OCCUPATION | Treemap | Treemap |
-| EDUCATION | Treemap | Treemap |
+| LOCATION | | Geomap |
 
 ### level {number}
 This method allows you to switch between the levels in your dimension. (Default is 1)
 
 ### measure {number|string}
 Set main measure for to show.
+
+### hasTimeDim {boolean | number | array}
+Tell to VizBuilder if chart for this dimension only show data from last year, an specific year, or an interval of years. If hasTimeDim: true, VizBuilder will use data of all years available in cube. Defaults to `false`
 
 
 
