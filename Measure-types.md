@@ -1,10 +1,9 @@
-For good recommendations of charts, measure aggregatorTypes must be:
+## Getting Started
 
-Current:
-AVG
-SUM
-COUNT
-
-New attributes:
-MEDIAN
-INDEX: (RCA, GINI, Growth)
+| aggregatorType | Description | Examples |
+| --- | --- | --- |
+| AVG | | Age Average, GRE AVG |
+| SUM | | Salary Sum |
+| COUNT | | Number of records, Salary records |
+| MEDIAN | | Age Median |
+| INDEX | | Gini, RCA, Salary Growth |
