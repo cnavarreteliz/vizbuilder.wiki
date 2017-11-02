@@ -28,5 +28,8 @@ Define the chart that you want for this dimension. By default, VizBuilder try to
 ### level {number}
 This method allows you to switch between the levels in your dimension. (Default is 1)
 
+### measure {number|string}
+Set main measure for to show.
+
 
 
